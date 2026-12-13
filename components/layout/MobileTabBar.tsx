@@ -40,7 +40,7 @@ export function MobileTabBar() {
       aria-label="Quick navigation"
       className="pb-safe fixed inset-x-0 bottom-0 z-50 px-3 md:hidden"
     >
-      <ul className="glass-dark mx-auto flex max-w-md items-end justify-between rounded-[22px] bg-abyss/80 px-2 py-1.5">
+      <ul className="glass-dark mx-auto flex max-w-md items-end justify-between rounded-[22px] bg-abyss/90 px-2 py-1.5">
         {tabs.map((t) => {
           const isActive = active === t.id;
           const Icon = t.icon;

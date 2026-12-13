@@ -113,8 +113,10 @@
 }
 
 /* ---------- Utilities ---------- */
+/* glass-* set only background-image / background-color, so a bg-* colour
+   utility on the same element still applies (the shorthand used to reset it). */
 @utility glass-dark {
-  background: linear-gradient(135deg, rgb(255 255 255 / 0.11), rgb(255 255 255 / 0.03));
+  background-image: linear-gradient(135deg, rgb(255 255 255 / 0.11), rgb(255 255 255 / 0.03));
   -webkit-backdrop-filter: blur(18px) saturate(150%);
   backdrop-filter: blur(18px) saturate(150%);
   box-shadow:
@@ -124,7 +126,7 @@
 }
 
 @utility glass-light {
-  background: rgb(255 255 255 / 0.82);
+  background-color: rgb(255 255 255 / 0.82);
   -webkit-backdrop-filter: blur(18px) saturate(170%);
   backdrop-filter: blur(18px) saturate(170%);
   box-shadow:
