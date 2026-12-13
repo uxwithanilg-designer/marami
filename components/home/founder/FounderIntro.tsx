@@ -95,7 +95,6 @@ export function FounderIntro() {
               src="/founder/founder-shylender-2022.jpg"
               alt={`${site.founder.name}, ${site.founder.title} of Marami Infotech Limited`}
               fill
-              quality={90}
               sizes="(min-width: 1024px) 440px, 90vw"
               className="object-cover object-top"
             />

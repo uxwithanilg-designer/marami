@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "marami",
+  "compatibility_date": "2026-12-01",
+  // The Next.js static export (next build -> out/) served as static assets.
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
